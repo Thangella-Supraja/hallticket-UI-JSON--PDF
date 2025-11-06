@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Request Formats</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-r from-purple-500 to-indigo-700 h-screen flex justify-center items-center">
+
+<div class="card-container">
+
+    <h2 class="title">🎫 Hall Ticket Generator</h2>
+
+    <input id="studentId" placeholder="Student ID" class="inputBox">
+    <input id="studentName" placeholder="Student Name" class="inputBox">
+    <input id="branch" placeholder="Branch" class="inputBox">
+    <input id="examCenter" placeholder="Exam Center" class="inputBox">
+
+    <label class="label">Request Content-Type:</label>
+    <select id="contentType" class="dropdown">
+        <option value="application/json">application/json </option>
+        <option value="application/xml">application/xml </option>
+        <option value="text/plain">text/plain </option>
+    </select>
+
+    <label class="label">Expected Response (Accept):</label>
+    <select id="acceptType" class="dropdown">
+        <option value="application/pdf">application/pdf </option>
+        <option value="application/json">application/json </option>
+        <option value="text/html">text/html </option>
+    </select>
+
+    <button onclick="generateHallTicket()" class="btn">Send Request</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
